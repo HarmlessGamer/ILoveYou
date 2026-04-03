@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I'm Sorry ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 30px;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    .heart {
+      font-size: 2em;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.2); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1em;
+      border: none;
+      border-radius: 25px;
+      background: white;
+      color: #ff4b7d;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffe0e6;
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 20px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>I'm Sorry ❤️</h1>
+    <p>
+      Hey My Love,<br><br>
+      I know I messed up, and I take full responsibility for my mistake. 
+      I'm truly sorry for hurting you. 
+      You mean so much to me, and it breaks my heart knowing I made you feel otherwise.
+      <br><br>
+      You've been nothing but amazing to me — loving, caring, and supportive. I'm sorry I didn't acknowledge my fault sooner and I am so sorry for making you wait that long yesterday afternoon
+      <br><br>
+      I understand you need space, and I respect that. But please know that I’m willing to do whatever it takes to make things right between us.
+      <br><br>
+      I miss you. I value you. I Love You, And I really don’t want to lose what we have.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="showMessage()">Click if you still care about me</button>
+
+    <p class="hidden-message" id="extraMessage">
+      No matter what happens, I’ll always be grateful for you. But I truly hope this isn’t the end of us. ❤️
+      I Love You So Much My Love, And I’m So Sorry For Hurting You. Please Forgive Me. 🙏
+    </p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('extraMessage').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
